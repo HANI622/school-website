@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Academics - ABC School</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f5f7fb;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: linear-gradient(45deg, #4facfe, #6a11cb);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(45deg, #4facfe, #6a11cb);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+            animation: fadeDown 1s ease;
+        }
+
+        /* Section */
+        .section {
+            padding: 70px 0;
+        }
+
+        /* ================= CARDS ================= */
+        .card {
+            border: none;
+            border-radius: 20px;
+            padding: 25px;
+            color: white;
+            transition: 0.4s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .col-md-4:nth-child(1) .card {
+            background: linear-gradient(45deg, #ff7e5f, #feb47b);
+        }
+
+        .col-md-4:nth-child(2) .card {
+            background: linear-gradient(45deg, #43cea2, #185a9d);
+        }
+
+        .col-md-4:nth-child(3) .card {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+        }
+
+        .card:hover {
+            transform: translateY(-12px) scale(1.05);
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -75%;
+            width: 50%;
+            height: 100%;
+            background: rgba(255,255,255,0.3);
+            transform: skewX(-25deg);
+        }
+
+        .card:hover::before {
+            animation: shine 0.8s;
+        }
+
+        @keyframes shine {
+            100% { left: 125%; }
+        }
+
+        /* ================= SUBJECT BOX ================= */
+        .subject-box {
+            padding: 15px;
+            border-radius: 15px;
+            font-weight: 500;
+            transition: 0.3s;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .subject-box:nth-child(1) { background: #ffe0e0; }
+        .subject-box:nth-child(2) { background: #e0ffe5; }
+        .subject-box:nth-child(3) { background: #e0ecff; }
+        .subject-box:nth-child(4) { background: #fff4e0; }
+
+        .subject-box:hover {
+            transform: scale(1.1);
+            background: linear-gradient(45deg, #4facfe, #6a11cb);
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(45deg, #6a11cb, #4facfe);
+        }
+
+        /* Animations */
+        @keyframes fadeDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ================= MOBILE ================= */
+        @media (max-width: 768px) {
+
+            .header {
+                padding: 50px 20px;
+            }
+
+            .header h1 {
+                font-size: 26px;
+            }
+
+            .section {
+                padding: 40px 10px;
+            }
+
+            .card {
+                margin-bottom: 15px;
+            }
+
+            .subject-box {
+                margin-bottom: 10px;
+            }
+
+            footer {
+                font-size: 14px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">ABC School</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="/academics">Academics</a></li>
+            <li class="nav-item"><a class="nav-link" href="/facilities">Facilities</a></li>
+            <li class="nav-item"><a class="nav-link" href="/gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+        </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<div class="header">
+    <h1>Academics</h1>
+    <p>Our Educational Structure & Curriculum</p>
+</div>
+
+<!-- Classes -->
+<section class="section container text-center">
+    <h2>Classes We Offer</h2>
+    <div class="row mt-4">
+
+        <div class="col-md-4">
+            <div class="card">
+                <h5>📘 Primary</h5>
+                <p>Class 1 to 5</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <h5>🎓 Secondary</h5>
+                <p>Class 6 to 10</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <h5>🚀 Higher Secondary</h5>
+                <p>Class 11 & 12</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Subjects -->
+<section class="section bg-light text-center">
+    <div class="container">
+        <h2>Subjects</h2>
+        <div class="row mt-4">
+
+            <div class="col-6 col-md-3">
+                <div class="subject-box">📐 Maths</div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="subject-box">🔬 Science</div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="subject-box">📖 English</div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="subject-box">💻 Computer</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Boards -->
+<section class="section container text-center">
+    <h2>Boards & Curriculum</h2>
+    <div class="row mt-4">
+
+        <div class="col-md-4">
+            <div class="card">
+                <h5>📘 CBSE</h5>
+                <p>Central Board of Secondary Education</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <h5>📗 GSEB</h5>
+                <p>Gujarat Board</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <h5>📙 ICSE</h5>
+                <p>Indian Certificate of Secondary Education</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Teaching -->
+<section class="section container text-center">
+    <h2>Teaching Method</h2>
+    <p>
+        We use smart classes, practical learning, group activities,
+        and digital tools to enhance student understanding.
+    </p>
+</section>
+
+<!-- Footer -->
+<footer class="text-white text-center p-3">
+    © 2026 ABC School | All Rights Reserved
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
